@@ -1,0 +1,31 @@
+a[href$="/reels/"]:not([href^="/explore/"]),
+:is(div, span):has(> a[href="/reels/"]:only-child),
+:is(div, span):has(> :only-child > a[href="/reels/"]:only-child) {
+  display: none !important;
+}
+
+@media (width >= 768px) {
+  a[href="/explore/"],
+  :is(div, span):has(> a[href="/explore/"]:only-child),
+  :is(div, span):has(> :only-child > a[href="/explore/"]:only-child) {
+    display: none !important;
+  }
+}
+
+@media (width < 768px) {
+  a[href="/explore/"] svg {
+    --ig-unhook-magnifier: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='7.5'/%3E%3Cpath d='M16 16l5.5 5.5'/%3E%3C/svg%3E");
+    background-color: currentColor;
+    -webkit-mask: var(--ig-unhook-magnifier) center / contain no-repeat;
+    mask: var(--ig-unhook-magnifier) center / contain no-repeat;
+  }
+
+  a[href="/explore/"] svg > * {
+    display: none !important;
+  }
+
+  html[data-ig-unhook-explore] main :is(a[href*="/p/"], a[href*="/reel/"]),
+  html[data-ig-unhook-explore] [data-ig-unhook-grid] {
+    display: none !important;
+  }
+}
