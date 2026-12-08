@@ -2,9 +2,17 @@
   "manifest_version": 3,
   "name": "IG-unhook",
   "version": "1.0.0",
-  "description": "Hides Reels and Explore on the Instagram website and replaces the suggested home feed with the Following feed.",
+  "description": "Hides Reels, Explore and (optionally) Stories on the Instagram website and shows the Following feed instead of the home feed.",
   "icons": {
     "128": "icon-128.png"
+  },
+  "permissions": ["storage"],
+  "action": {
+    "default_title": "IG-unhook",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "128": "icon-128.png"
+    }
   },
   "content_scripts": [
     {

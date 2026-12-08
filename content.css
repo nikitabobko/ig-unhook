@@ -29,3 +29,11 @@ a[href$="/reels/"]:not([href^="/explore/"]),
     display: none !important;
   }
 }
+
+html:not([data-ig-unhook-stories="allow"]) :is(a[href^="/stories/"], [data-ig-unhook-stories-ui]) {
+  display: none !important;
+}
+
+html[data-ig-unhook-stories-page]:not([data-ig-unhook-stories="allow"]) body {
+  opacity: 0 !important;
+}
