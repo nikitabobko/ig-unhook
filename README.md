@@ -26,3 +26,8 @@ It makes no network requests and collects no data.
 ## Use of AI
 
 100% AI vibecoded. I didn't read the code
+
+## Alternatives
+
+- [IGPlus](https://github.com/ptjaworski/igplus-extension)
+- [Undistracted](https://undistracted.app/)
