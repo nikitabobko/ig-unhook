@@ -21,7 +21,7 @@ It makes no network requests and collects no data.
 ## Install
 
 - Firefox: https://addons.mozilla.org/en-US/firefox/addon/ig-unhook/ (Publishing is WIP)
-- Chrome: WIP
+- Chrome: https://chromewebstore.google.com/detail/ig-unhook/mibccnkpgmgficefhigobdjhcgcapmio
 
 ## Use of AI
 
